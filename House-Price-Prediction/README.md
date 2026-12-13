@@ -22,3 +22,4 @@ From this project folder, install the dependencies:
 
 ```bash
 python -m pip install -r requirements.txt
+```

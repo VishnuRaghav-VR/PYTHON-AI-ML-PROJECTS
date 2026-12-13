@@ -1,6 +1,3 @@
-
-**`House-Price-Prediction/requirements.txt`**
-```text
 pandas
 scikit-learn
 jupyter
