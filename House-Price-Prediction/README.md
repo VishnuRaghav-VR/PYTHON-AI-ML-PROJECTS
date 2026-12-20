@@ -18,8 +18,19 @@ These results are for the current train/test split; predictions may have differe
 
 ## Run the notebook
 
-From this project folder, install the dependencies:
+From this project folder, create a virtual environment and install dependencies:
 
 ```bash
+python -m venv .venv
+.venv\Scripts\activate
 python -m pip install -r requirements.txt
+python -m pip install jupyter
 ```
+
+Start Jupyter and open `notebooks/house_price_prediction.ipynb`:
+
+```bash
+jupyter notebook
+```
+
+Run all notebook cells from top to bottom.
